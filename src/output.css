@@ -484,6 +484,9 @@
   .w-62 {
     width: calc(var(--spacing) * 62);
   }
+  .w-64 {
+    width: calc(var(--spacing) * 64);
+  }
   .w-70 {
     width: calc(var(--spacing) * 70);
   }
@@ -519,6 +522,9 @@
   }
   .max-w-3xl {
     max-width: var(--container-3xl);
+  }
+  .max-w-250 {
+    max-width: calc(var(--spacing) * 250);
   }
   .max-w-\[250px\] {
     max-width: 250px;
@@ -947,6 +953,9 @@
   }
   .py-6 {
     padding-block: calc(var(--spacing) * 6);
+  }
+  .pt-1 {
+    padding-top: calc(var(--spacing) * 1);
   }
   .pt-8 {
     padding-top: calc(var(--spacing) * 8);

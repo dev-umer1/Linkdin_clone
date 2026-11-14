@@ -9,32 +9,37 @@
     </head>
     <body class="font-['-apple-system','system-ui','Segoe_UI','Roboto','Helvetica_Neue','Arial','sans-serif']">
         <div class="grid min-h-screen bg-[#F4F2EE]">
+
             <!-- nav bar -->
             <nav class="grid fixed top-0 w-full z-50">
-                <div class="flex items-center justify-between h-13 px-18 bg-[#FFFFFF] text-[#666666]">
+                <div class="flex items-center justify-between h-13 md:px-18 px-6 bg-[#FFFFFF] text-[#666666]">
                     <div class="flex space-x-1">  
                         <div class="flex items-center w-10 h-10 cursor-pointer">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-14 h-14 text-[#0A66C2]">
                                 <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path>
                             </svg>
                         </div>
-                        <div class="flex relative w-70">
-                            <div class="absolute inset-y-0 flex items-center pl-3 pointer-events-none">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-6 text-[#404040]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <div class="relative min-w-0 w-28 min-[400px]:w-36 sm:w-40 md:w-48 lg:w-64 xl:w-72">
+                            <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-[#404040]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
                                 </svg>
                             </div>
-                            <input type="text" placeholder="Search" class="text-sm border border-[#AAAAAA] placeholder:text-[#706666] rounded-full pl-10 pr-4 h-9 w-full focus:outline-none"/>
+                            <input
+                                type="text"
+                                placeholder="Search"
+                                class="w-full min-w-0 h-9 text-sm border border-[#AAAAAA] placeholder:text-[#706666] rounded-full pl-9 pr-3 focus:outline-none"
+                            />
                         </div>
                     </div>
-                    <div class="flex space-x-6 border-r border-[#E8E8E8] pr-4 pl-28">
-                        <div class="flex flex-col items-center cursor-pointer p-1 text-black border-b-2 border-[#191919]">
+                    <div class="hidden md:flex space-x-6 border-r border-[#E8E8E8] pr-4 lg:pl-18">
+                        <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black text-black border-b-2 border-[#191919]">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-supported-dps="24x24" fill="currentColor" class="mercado-match" width="24" height="24" focusable="false">
                                 <path d="M23 9v2h-2v7a3 3 0 01-3 3h-4v-6h-4v6H6a3 3 0 01-3-3v-7H1V9l11-7 5 3.18V2h3v5.09z"></path>
                             </svg>
-                            <span class="text-[12px]">Home</span>
+                            <a href="linkedin-feed.html" class="text-[12px]">Home</a>
                         </div>
-                        <div class="flex flex-col items-center cursor-pointer p-1">
+                        <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-supported-dps="24x24" fill="currentColor" class="mercado-match" width="24" height="24" focusable="false">
                                 <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
                             </svg>
@@ -63,252 +68,366 @@
                             <a href="linkedin-profile.html" class="text-[12px]">Me <i class="fa-solid fa-caret-down text-[12px]"></i></a>
                         </div>
                     </div>
-                    <div class="flex space-x-6 items-center">
+                    <div class="flex md:space-x-6 space-x-2 items-center">
                         <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-supported-dps="24x24" fill="currentColor" class="mercado-match" width="24" height="24" focusable="false">
                             <path d="M3 3h4v4H3zm7 4h4V3h-4zm7-4v4h4V3zM3 14h4v-4H3zm7 0h4v-4h-4zm7 0h4v-4h-4zM3 21h4v-4H3zm7 0h4v-4h-4zm7 0h4v-4h-4z"></path>
                             </svg>
-                            <span class="text-[12px]">For Business <i class="fa-solid fa-caret-down text-[12px]"></i></span>
+                            <span class="text-[12px] hidden md:inline">For Business <i class="fa-solid fa-caret-down text-[12px]"></i></span>
                         </div>
                         <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <i class="fa-solid fa-square text-[#E7A33E] text-[22px]"></i>
-                            <span class="text-[11px]">Try Premium for PKRO</span>
+                            <span class="text-[11px] hidden md:inline">Try Premium for PKRO</span>
                         </div>  
-                    </div>      
+                    </div>
+                    <button id="menuBtn" class="md:hidden p-2 pr-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>      
                 </div>
             </nav>
 
+            <!-- Responsive section -->
+            <div id="mobileMenu" class="hidden fixed top-14 left-0 w-full bg-white border-t border-[#E8E8E8] shadow-md z-40">
+
+                <div class="flex flex-col divide-y">
+
+                    <!-- Home -->
+                    <a href="linkedin-feed.html" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M23 9v2h-2v7a3 3 0 01-3 3h-4v-6h-4v6H6a3 3 0 01-3-3v-7H1V9l11-7 5 3.18V2h3v5.09z"></path>
+                        </svg>
+                        <span class="text-[12px]">Home</span>
+                    </a>
+
+                    <!-- Network -->
+                    <a href="linkedin-network.html" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
+                        </svg>
+                        <span class="text-[12px]">My Network</span>
+                    </a>
+
+                    <!-- Jobs -->
+                    <a href="#" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
+                        </svg>
+                        <span class="text-[12px]">Jobs</span>
+                    </a>
+
+                    <!-- Messaging -->
+                    <a href="#" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M16 4H8a7 7 0 000 14h4v4l8.16-5.39A6.78 6.78 0 0023 11a7 7 0 00-7-7zm-8 8.25A1.25 1.25 0 119.25 11 1.25 1.25 0 018 12.25zm4 0A1.25 1.25 0 1113.25 11 1.25 1.25 0 0112 12.25zm4 0A1.25 1.25 0 1117.25 11 1.25 0 0116 12.25z"></path>
+                        </svg>
+                        <span class="text-[12px]">Messaging</span>
+                    </a>
+
+                    <!-- Notifications -->
+                    <a href="#" class="p-4 flex items-center gap-3 hover:text-black">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M22 19h-8.28a2 2 0 11-3.44 0H2v-1a4.52 4.52 0 011.17-2.83l1-1.17h15.7l1 1.17A4.42 4.42 0 0122 18zM18.21 7.44A6.27 6.27 0 0012 2a6.27 6.27 0 00-6.21 5.44L5 13h14z"></path>
+                        </svg>
+                        <span class="text-[12px]">Notifications</span>
+                    </a>
+
+                    <!-- Profile -->
+                    <a href="linkedin-profile.html" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
+                        </svg>
+                        <span class="text-[12px]">Profile</span>
+                    </a>
+
+                </div>
+            </div>
+
             <div class="grid justify-center">
-                <div class="flex flex-row px-16 pt-19 justify-between space-x-3">
+                <div class="flex md:flex-row flex-col md:px-18 px-6 pt-19 space-x-3">
                     <!-- slider  -->
-                    <div class="space-y-1">
-                        <div class="bg-[#FFFFFF] rounded-xl h-66 w-57 border border-[#E8E8E8] overflow-hidden">
+                    <div class="space-y-1 w-full lg:w-64">
+    
+                        <!-- Profile Card -->
+                        <div class="bg-white rounded-xl w-full border border-[#E8E8E8] overflow-hidden">
                             <div>
-                                <img src="./assets/images/profile-img-bg.png" class="rounded-t-lg h-17 w-full object-cover bg-cover bg-center relative" alt="Profile">
+                                <img src="./assets/images/profile-img-bg.png"
+                                    class="rounded-t-lg h-20 sm:h-24 w-full object-cover" alt="Profile">
                             </div>
+
                             <div class="relative px-4">
-                                <img src="./assets/images/profile-img.jpg" class="w-20 h-20 rounded-full border-2 border-[#ffffff] absolute -top-10 object-cover" alt="" />
+                                <img src="./assets/images/profile-img.jpg"
+                                    class="w-16 h-16 sm:w-20 sm:h-20 rounded-full border-2 border-white absolute -top-8 sm:-top-10 object-cover" />
                             </div>
-                            <div class="pt-10 px-4">
-                                <p class="text-xl font-semibold">
+
+                            <div class="pt-10 px-4 pb-4">
+                                <p class="text-lg sm:text-xl font-semibold">
                                     Mohammad Umer
                                 </p>
-                                <p class="text-[12px] text-[#343434] mt-1">
+
+                                <p class="text-[11px] sm:text-[12px] text-[#343434] mt-1">
                                     Aspiring Website Developer | ‘Exploring’ | PYTHON | C++ | HTML
                                 </p>
-                                <p class="text-[12px] text-[#787878] mt-1">
+
+                                <p class="text-[11px] sm:text-[12px] text-[#787878] mt-1">
                                     Mirpur Khas District, Sindh
                                 </p>
-                                <div class="mt-2">
-                                <button class="flex px-4 w-48 items-center gap-2 border border-dashed text-[#5D6E7F] bg-gray-200 rounded-lg hover:border-2 border-[#9EB5CA] hover:bg-[#DFDEDA] transition">
-                                    <span class="text-xl font-bold">+</span>
-                                    <span class="text-[14px]">Experience</span>
-                                </button>
+
+                                <div class="mt-3">
+                                    <button class="flex w-full sm:w-auto px-4 py-1 items-center gap-2 border border-dashed text-[#5D6E7F] bg-gray-200 rounded-lg hover:border-2 hover:border-[#9EB5CA] hover:bg-[#DFDEDA] transition">
+                                        <span class="text-lg font-bold">+</span>
+                                        <span class="text-[13px] sm:text-[14px]">Experience</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] h-20 w-57 rounded-xl px-4 py-4 border border-[#E8E8E8] space-y-2">
-                            <p class="text-[13px] font-medium">Profile viewers<span class="pl-20 text-[#0C67C2]">188</span></p>
-                            <p class="text-[13px] font-medium">Post impressions<span class="pl-17 text-[#0C67C2]">325</span></p>
+
+                        <!-- Stats Card -->
+                        <div class="bg-white rounded-xl w-full px-4 py-4 border border-[#E8E8E8] space-y-2">
+                            <div class="flex justify-between text-[12px] sm:text-[13px] font-medium">
+                                <span>Profile viewers</span>
+                                <span class="text-[#0C67C2]">188</span>
+                            </div>
+
+                            <div class="flex justify-between text-[12px] sm:text-[13px] font-medium">
+                                <span>Post impressions</span>
+                                <span class="text-[#0C67C2]">325</span>
+                            </div>
                         </div>
-                        <div class="bg-[#FFFFFF] h-16 rounded-xl px-4 py-4 border border-[#E8E8E8]">
-                            <p class="text-[13px] text-[#666666]">Grow your career with premium</p>
-                            <p class="text-[13px] font-medium hover:text-[#2677C9]"><i class="fa-solid fa-square text-[#E7A33E] pr-3"></i><span>Try 1 month for PKRO</span></p>
+
+                        <!-- Premium Card -->
+                        <div class="bg-white rounded-xl w-full px-4 py-4 border border-[#E8E8E8]">
+                            <p class="text-[12px] sm:text-[13px] text-[#666666]">
+                                Grow your career with premium
+                            </p>
+
+                            <p class="text-[12px] sm:text-[13px] font-medium hover:text-[#2677C9] mt-1">
+                                <i class="fa-solid fa-square text-[#E7A33E] pr-2"></i>
+                                Try 1 month for PKRO
+                            </p>
                         </div>
-                        <div class="bg-[#FFFFFF] h-40 rounded-xl px-4 py-4 border border-[#E8E8E8] space-y-4">  
-                            <div class="flex">
-                                <a href="" class="inline-flex gap-5">
+
+                        <!-- Links Card -->
+                        <div class="bg-white rounded-xl w-full px-4 py-4 border border-[#E8E8E8] space-y-3">
+                            
+                            <a href="" class="flex items-center gap-4 text-[12px] sm:text-[13px] font-medium">
                                 <i class="fa-solid fa-bookmark"></i>
-                                <span class="text-[13px] font-medium">Saved items</span></a>
-                            </div> 
-                            <div class="flex">
-                                <a href="" class="inline-flex gap-3">
+                                Saved items
+                            </a>
+
+                            <a href="" class="flex items-center gap-4 text-[12px] sm:text-[13px] font-medium">
                                 <i class="fa-solid fa-people-group"></i>
-                                <span class="text-[13px] font-medium">Groups</span></a>
-                            </div>
-                            <div class="flex">
-                                <a href="" class="inline-flex gap-4">
+                                Groups
+                            </a>
+
+                            <a href="" class="flex items-center gap-4 text-[12px] sm:text-[13px] font-medium">
                                 <i class="fa-solid fa-newspaper"></i>
-                                <span class="text-[13px] font-medium">Newsletters</span></a>
-                            </div>
-                            <div class="flex">
-                                <a href="" class="inline-flex gap-4">
+                                Newsletters
+                            </a>
+
+                            <a href="" class="flex items-center gap-4 text-[12px] sm:text-[13px] font-medium">
                                 <i class="fa-regular fa-calendar"></i>
-                                <span class="text-[13px] font-medium">Events</span></a>
-                            </div>
+                                Events
+                            </a>
+
                         </div>
                     </div>
 
                     <!-- bottom feed -->
-                    <div class="space-y-2 mb-4">
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-136 h-30 px-4 py-4 p-4">
-                            <div class="flex items-center space-x-3">
-                                <img src="./assets/images/profile-img.jpg" alt="Profile" class="w-10 h-10 rounded-full object-cover">
-                                <input type="text" placeholder="Start a post" class="flex-1 border border-[#AAAAAA] bg-[#F3F3F3] placeholder-black rounded-full px-4 py-3.5 text-sm font-medium focus:outline-none">
+                    <div class="space-y-2 w-full lg:w-140 mb-4">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-full lg:max-w-2xl px-4 py-4">
+    
+                            <!-- Top Input -->
+                            <div class="flex items-center gap-3">
+                                <img src="./assets/images/profile-img.jpg"
+                                    alt="Profile"
+                                    class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+
+                                <input type="text"
+                                    placeholder="Start a post"
+                                    class="flex-1 border border-[#AAAAAA] bg-[#F3F3F3]
+                                    placeholder-black rounded-full
+                                    px-4 py-2.5 sm:py-3
+                                    text-sm sm:text-base font-medium
+                                    focus:outline-none focus:ring-2 focus:ring-[#0A66C2] transition">
                             </div>
-                            <div class="flex justify-between mt-2 text-sm px-5">
-                                <button class="flex items-center space-x-1 text-[#202020] hover:bg-[#F3F3F3] rounded-lg px-2 py-2">
-                                    <i class="fa-brands fa-youtube text-[#5F9B41] text-[20px]"></i>
+
+                            <!-- Actions -->
+                            <div class="flex justify-between sm:justify-around mt-3 text-sm sm:text-base flex-wrap gap-2">
+                                
+                                <button class="flex items-center gap-2 text-[#202020] hover:bg-[#F3F3F3] rounded-lg px-3 py-2 transition">
+                                    <i class="fa-brands fa-youtube text-[#5F9B41] text-[18px] sm:text-[20px]"></i>
                                     <span class="font-medium">Video</span>
                                 </button>
-                                <button class="flex items-center space-x-1 text-[#202020] hover:bg-[#F3F3F3] rounded-lg px-2 py-2">
-                                    <i class="fas fa-image text-[#0A66C2] text-[20px]"></i>
+
+                                <button class="flex items-center gap-2 text-[#202020] hover:bg-[#F3F3F3] rounded-lg px-3 py-2 transition">
+                                    <i class="fas fa-image text-[#0A66C2] text-[18px] sm:text-[20px]"></i>
                                     <span class="font-medium">Photo</span>
                                 </button>
-                                <button class="flex items-center space-x-1 text-[#202020] hover:bg-[#F3F3F3] rounded-lg px-2 py-2">
-                                    <i class="fa-solid fa-newspaper text-[#B24020] text-[20px]"></i>
+
+                                <button class="flex items-center gap-2 text-[#202020] hover:bg-[#F3F3F3] rounded-lg px-3 py-2 transition">
+                                    <i class="fa-solid fa-newspaper text-[#B24020] text-[18px] sm:text-[20px]"></i>
                                     <span class="font-medium">Write article</span>
                                 </button>
+
                             </div>
                         </div>
-                        <div class="flex items-center w-full gap-4">
+                        <div class="flex flex-wrap items-center w-full gap-2 sm:gap-4">
+    
+                            <!-- Line -->
                             <div class="flex-1 border-t border-[#C0BEBB]"></div>
-                            <div class="flex items-center gap-1 text-[12px] text-gray-600 cursor-pointer">
+
+                            <!-- Sort -->
+                            <div class="flex items-center gap-1 text-[11px] sm:text-[12px] text-gray-600 cursor-pointer whitespace-nowrap">
                                 <span>Sort by:</span>
                                 <span class="font-semibold text-gray-900">Top</span>
                                 <i class="fa-solid fa-caret-down text-xs"></i>
                             </div>
+
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-136">
-                            <div class="px-4 py-2 space-y-3">
-                                <div class="flex items-center space-x-4">
-                                    <img src="./assets/images/profile-img.jpg" alt="Profile" class="w-12 h-12 rounded-full object-cover">
-                                    <div class="flex-1">
-                                        <p class="text-sm font-medium text-[#1A1A1A]">Mohammad Umer . <span class="text-[12px] text-[#666666]">You</span></p>
-                                        <p class="text-[12px] text-[#666666]">Aspiring Software Developer | ‘Exploring’ | ....</p>
-                                        <p class="text-[12px] text-[#666666]">1w .</p>
+                        <div class="w-full lg:max-w-2xl mx-auto">
+                            <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl">
+                                <div class="px-4 py-2 space-y-3">
+                                    <div class="flex items-center space-x-4">
+                                        <img src="./assets/images/profile-img.jpg" alt="Profile" class="w-12 h-12 rounded-full object-cover">
+                                        <div class="flex-1">
+                                            <p class="text-sm font-medium text-[#1A1A1A]">Mohammad Umer . <span class="text-[12px] text-[#666666]">You</span></p>
+                                            <p class="text-[12px] text-[#666666]">Aspiring Software Developer | ‘Exploring’ | ....</p>
+                                            <p class="text-[12px] text-[#666666]">1w .</p>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <p class="text-[15px]">📌 Basics of C++</p>
+                                        <p class="text-[15px]">🔹 What is C++<span class="text-[12px] text-[#666666]">...more</span></p> 
                                     </div>
                                 </div>
-                                <div>
-                                    <p class="text-[15px]">📌 Basics of C++</p>
-                                    <p class="text-[15px]">🔹 What is C++<span class="text-[12px] text-[#666666]">...more</span></p> 
+                                <div class="border border-[#E8E8E8]">
+                                    <img src="./assets/images/feed-img-01.png" alt="">
                                 </div>
-                            </div>
-                            <div class="border border-[#E8E8E8]">
-                                <img src="./assets/images/feed-img-01.png" alt="">
-                            </div>
-                            <div class="flex space-x-6 border-r border-[#E8E8E8] justify-between px-16 py-1">
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="thumbs-up-outline-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="289" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="m12.91 7-2.25-2.57a8.2 8.2 0 0 1-1.5-2.55L9 1.37A2.08 2.08 0 0 0 7 0a2.08 2.08 0 0 0-2.06 2.08v1.17a5.8 5.8 0 0 0 .31 1.89l.28.86H2.38A1.47 1.47 0 0 0 1 7.47a1.45 1.45 0 0 0 .64 1.21 1.48 1.48 0 0 0-.37 2.06 1.54 1.54 0 0 0 .62.51h.05a1.6 1.6 0 0 0-.19.71A1.47 1.47 0 0 0 3 13.42v.1A1.46 1.46 0 0 0 4.4 15h4.83a5.6 5.6 0 0 0 2.48-.58l1-.42H14V7zM12 12.11l-1.19.52a3.6 3.6 0 0 1-1.58.37H5.1a.55.55 0 0 1-.53-.4l-.14-.48-.49-.21a.56.56 0 0 1-.34-.6l.09-.56-.42-.42a.56.56 0 0 1-.09-.68L3.55 9l-.4-.61A.28.28 0 0 1 3.3 8h5L7.14 4.51a4.2 4.2 0 0 1-.2-1.26V2.08A.09.09 0 0 1 7 2a.1.1 0 0 1 .08 0l.18.51a10 10 0 0 0 1.9 3.24l2.84 3z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Like</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="comment-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="202" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M5 8h5v1H5zm11-.5v.08a6 6 0 0 1-2.75 5L8 16v-3H5.5A5.51 5.51 0 0 1 0 7.5 5.62 5.62 0 0 1 5.74 2h4.76A5.5 5.5 0 0 1 16 7.5m-2 0A3.5 3.5 0 0 0 10.5 4H5.74A3.62 3.62 0 0 0 2 7.5 3.53 3.53 0 0 0 5.5 11H10v1.33l2.17-1.39A4 4 0 0 0 14 7.58zM5 7h6V6H5z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Comment</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="repost-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="255" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M4 10H2V5c0-1.66 1.34-3 3-3h3.85L7.42 0h2.44L12 3 9.86 6H7.42l1.43-2H5c-.55 0-1 .45-1 1zm8-4v5c0 .55-.45 1-1 1H7.15l1.43-2H6.14L4 13l2.14 3h2.44l-1.43-2H11c1.66 0 3-1.34 3-3V6z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Repost</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="send-privately-small" fill="currentColor" aria-hidden="true" data-rtl="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="232" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M14 2 0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Send</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-136">
-                            <div class="px-4 py-2 space-y-3">
-                                <div class="flex items-center space-x-4">
-                                    <img src="./assets/images/logos/feed-logo-02.png" alt="Profile" class="w-12 h-12 rounded-full object-cover">
-                                    <div class="flex-1">
-                                        <p class="text-sm font-medium text-[#1A1A1A]">Mohammad Mohib . <span class="text-[12px] text-[#666666]">2nd</span></p>
-                                        <p class="text-[12px] text-[#666666]">IT Support Trainee who turns technical problems into simple, human so...</p>
-                                        <p class="text-[12px] text-[#666666]">20h .</p>
+                                <div class="flex space-x-6 border-r border-[#E8E8E8] justify-betweenpx-2 sm:px-6 py-2 text-xs sm:text-sm">
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="thumbs-up-outline-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="289" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="m12.91 7-2.25-2.57a8.2 8.2 0 0 1-1.5-2.55L9 1.37A2.08 2.08 0 0 0 7 0a2.08 2.08 0 0 0-2.06 2.08v1.17a5.8 5.8 0 0 0 .31 1.89l.28.86H2.38A1.47 1.47 0 0 0 1 7.47a1.45 1.45 0 0 0 .64 1.21 1.48 1.48 0 0 0-.37 2.06 1.54 1.54 0 0 0 .62.51h.05a1.6 1.6 0 0 0-.19.71A1.47 1.47 0 0 0 3 13.42v.1A1.46 1.46 0 0 0 4.4 15h4.83a5.6 5.6 0 0 0 2.48-.58l1-.42H14V7zM12 12.11l-1.19.52a3.6 3.6 0 0 1-1.58.37H5.1a.55.55 0 0 1-.53-.4l-.14-.48-.49-.21a.56.56 0 0 1-.34-.6l.09-.56-.42-.42a.56.56 0 0 1-.09-.68L3.55 9l-.4-.61A.28.28 0 0 1 3.3 8h5L7.14 4.51a4.2 4.2 0 0 1-.2-1.26V2.08A.09.09 0 0 1 7 2a.1.1 0 0 1 .08 0l.18.51a10 10 0 0 0 1.9 3.24l2.84 3z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Like</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="comment-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="202" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M5 8h5v1H5zm11-.5v.08a6 6 0 0 1-2.75 5L8 16v-3H5.5A5.51 5.51 0 0 1 0 7.5 5.62 5.62 0 0 1 5.74 2h4.76A5.5 5.5 0 0 1 16 7.5m-2 0A3.5 3.5 0 0 0 10.5 4H5.74A3.62 3.62 0 0 0 2 7.5 3.53 3.53 0 0 0 5.5 11H10v1.33l2.17-1.39A4 4 0 0 0 14 7.58zM5 7h6V6H5z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Comment</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="repost-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="255" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M4 10H2V5c0-1.66 1.34-3 3-3h3.85L7.42 0h2.44L12 3 9.86 6H7.42l1.43-2H5c-.55 0-1 .45-1 1zm8-4v5c0 .55-.45 1-1 1H7.15l1.43-2H6.14L4 13l2.14 3h2.44l-1.43-2H11c1.66 0 3-1.34 3-3V6z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Repost</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="send-privately-small" fill="currentColor" aria-hidden="true" data-rtl="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="232" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M14 2 0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Send</span>
                                     </div>
                                 </div>
-                                <div>
-                                    <p class="text-[15px]">Turning "Static" into "systematic"</p>
-                                    <p class="text-[15px]">I've been diving deep into CSS lately,and what better way to learn then <span class="text-[12px] text-[#666666]">...more</span></p> 
-                                </div>
                             </div>
-                            <div class="border border-[#E8E8E8]">
-                                <img src="./assets/images/feed-img-02.png" alt="">
-                            </div>
-                            <div class="flex space-x-6 border-r border-[#E8E8E8] justify-between px-16 py-1">
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="thumbs-up-outline-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="289" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="m12.91 7-2.25-2.57a8.2 8.2 0 0 1-1.5-2.55L9 1.37A2.08 2.08 0 0 0 7 0a2.08 2.08 0 0 0-2.06 2.08v1.17a5.8 5.8 0 0 0 .31 1.89l.28.86H2.38A1.47 1.47 0 0 0 1 7.47a1.45 1.45 0 0 0 .64 1.21 1.48 1.48 0 0 0-.37 2.06 1.54 1.54 0 0 0 .62.51h.05a1.6 1.6 0 0 0-.19.71A1.47 1.47 0 0 0 3 13.42v.1A1.46 1.46 0 0 0 4.4 15h4.83a5.6 5.6 0 0 0 2.48-.58l1-.42H14V7zM12 12.11l-1.19.52a3.6 3.6 0 0 1-1.58.37H5.1a.55.55 0 0 1-.53-.4l-.14-.48-.49-.21a.56.56 0 0 1-.34-.6l.09-.56-.42-.42a.56.56 0 0 1-.09-.68L3.55 9l-.4-.61A.28.28 0 0 1 3.3 8h5L7.14 4.51a4.2 4.2 0 0 1-.2-1.26V2.08A.09.09 0 0 1 7 2a.1.1 0 0 1 .08 0l.18.51a10 10 0 0 0 1.9 3.24l2.84 3z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Like</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="comment-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="202" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M5 8h5v1H5zm11-.5v.08a6 6 0 0 1-2.75 5L8 16v-3H5.5A5.51 5.51 0 0 1 0 7.5 5.62 5.62 0 0 1 5.74 2h4.76A5.5 5.5 0 0 1 16 7.5m-2 0A3.5 3.5 0 0 0 10.5 4H5.74A3.62 3.62 0 0 0 2 7.5 3.53 3.53 0 0 0 5.5 11H10v1.33l2.17-1.39A4 4 0 0 0 14 7.58zM5 7h6V6H5z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Comment</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="repost-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="255" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M4 10H2V5c0-1.66 1.34-3 3-3h3.85L7.42 0h2.44L12 3 9.86 6H7.42l1.43-2H5c-.55 0-1 .45-1 1zm8-4v5c0 .55-.45 1-1 1H7.15l1.43-2H6.14L4 13l2.14 3h2.44l-1.43-2H11c1.66 0 3-1.34 3-3V6z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Repost</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="send-privately-small" fill="currentColor" aria-hidden="true" data-rtl="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="232" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M14 2 0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Send</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-136">
-                            <div class="px-4 py-2 space-y-3">
-                                <div class="flex items-center space-x-4">
-                                    <img src="./assets/images/logos/feed-logo-03.jpg" alt="Profile" class="w-12 h-12 rounded-full object-cover">
-                                    <div class="flex-1">
-                                        <p class="text-sm font-medium text-[#1A1A1A]">Khushi Sharma . <span class="text-[12px] text-[#666666]">2nd</span></p>
-                                        <p class="text-[12px] text-[#666666]">Content & Digital Strategy Lead | Brand Growth | Campaign Execution...</p>
-                                        <p class="text-[12px] text-[#666666]">1w • </p>
+                            <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl">
+                                <div class="px-4 py-2 space-y-3">
+                                    <div class="flex items-center space-x-4">
+                                        <img src="./assets/images/logos/feed-logo-02.png" alt="Profile" class="w-12 h-12 rounded-full object-cover">
+                                        <div class="flex-1">
+                                            <p class="text-sm font-medium text-[#1A1A1A]">Mohammad Mohib . <span class="text-[12px] text-[#666666]">2nd</span></p>
+                                            <p class="text-[12px] text-[#666666]">IT Support Trainee who turns technical problems into simple, human so...</p>
+                                            <p class="text-[12px] text-[#666666]">20h .</p>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <p class="text-[15px]">Turning "Static" into "systematic"</p>
+                                        <p class="text-[15px]">I've been diving deep into CSS lately,and what better way to learn then <span class="text-[12px] text-[#666666]">...more</span></p> 
                                     </div>
                                 </div>
-                                <div>
-                                    <p class="text-[15px]">📊 Excel vs SQL vs Python — which one actually wins?</p>
-                                    <p class="text-[15px]">Short answer: none of them alone. <span class="text-[12px] text-[#666666]">...more</span></p> 
+                                <div class="border border-[#E8E8E8]">
+                                    <img src="./assets/images/feed-img-02.png" alt="">
+                                </div>
+                                <div class="flex space-x-6 border-r border-[#E8E8E8] justify-betweenpx-2 sm:px-6 py-2 text-xs sm:text-sm">
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="thumbs-up-outline-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="289" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="m12.91 7-2.25-2.57a8.2 8.2 0 0 1-1.5-2.55L9 1.37A2.08 2.08 0 0 0 7 0a2.08 2.08 0 0 0-2.06 2.08v1.17a5.8 5.8 0 0 0 .31 1.89l.28.86H2.38A1.47 1.47 0 0 0 1 7.47a1.45 1.45 0 0 0 .64 1.21 1.48 1.48 0 0 0-.37 2.06 1.54 1.54 0 0 0 .62.51h.05a1.6 1.6 0 0 0-.19.71A1.47 1.47 0 0 0 3 13.42v.1A1.46 1.46 0 0 0 4.4 15h4.83a5.6 5.6 0 0 0 2.48-.58l1-.42H14V7zM12 12.11l-1.19.52a3.6 3.6 0 0 1-1.58.37H5.1a.55.55 0 0 1-.53-.4l-.14-.48-.49-.21a.56.56 0 0 1-.34-.6l.09-.56-.42-.42a.56.56 0 0 1-.09-.68L3.55 9l-.4-.61A.28.28 0 0 1 3.3 8h5L7.14 4.51a4.2 4.2 0 0 1-.2-1.26V2.08A.09.09 0 0 1 7 2a.1.1 0 0 1 .08 0l.18.51a10 10 0 0 0 1.9 3.24l2.84 3z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Like</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="comment-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="202" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M5 8h5v1H5zm11-.5v.08a6 6 0 0 1-2.75 5L8 16v-3H5.5A5.51 5.51 0 0 1 0 7.5 5.62 5.62 0 0 1 5.74 2h4.76A5.5 5.5 0 0 1 16 7.5m-2 0A3.5 3.5 0 0 0 10.5 4H5.74A3.62 3.62 0 0 0 2 7.5 3.53 3.53 0 0 0 5.5 11H10v1.33l2.17-1.39A4 4 0 0 0 14 7.58zM5 7h6V6H5z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Comment</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="repost-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="255" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M4 10H2V5c0-1.66 1.34-3 3-3h3.85L7.42 0h2.44L12 3 9.86 6H7.42l1.43-2H5c-.55 0-1 .45-1 1zm8-4v5c0 .55-.45 1-1 1H7.15l1.43-2H6.14L4 13l2.14 3h2.44l-1.43-2H11c1.66 0 3-1.34 3-3V6z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Repost</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="send-privately-small" fill="currentColor" aria-hidden="true" data-rtl="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="232" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M14 2 0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Send</span>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="border border-[#E8E8E8]">
-                                <img src="./assets/images/feed-img-03.png" alt="">
-                            </div>
-                            <div class="flex space-x-6 border-r border-[#E8E8E8] justify-between px-16 py-1">
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="thumbs-up-outline-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="289" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="m12.91 7-2.25-2.57a8.2 8.2 0 0 1-1.5-2.55L9 1.37A2.08 2.08 0 0 0 7 0a2.08 2.08 0 0 0-2.06 2.08v1.17a5.8 5.8 0 0 0 .31 1.89l.28.86H2.38A1.47 1.47 0 0 0 1 7.47a1.45 1.45 0 0 0 .64 1.21 1.48 1.48 0 0 0-.37 2.06 1.54 1.54 0 0 0 .62.51h.05a1.6 1.6 0 0 0-.19.71A1.47 1.47 0 0 0 3 13.42v.1A1.46 1.46 0 0 0 4.4 15h4.83a5.6 5.6 0 0 0 2.48-.58l1-.42H14V7zM12 12.11l-1.19.52a3.6 3.6 0 0 1-1.58.37H5.1a.55.55 0 0 1-.53-.4l-.14-.48-.49-.21a.56.56 0 0 1-.34-.6l.09-.56-.42-.42a.56.56 0 0 1-.09-.68L3.55 9l-.4-.61A.28.28 0 0 1 3.3 8h5L7.14 4.51a4.2 4.2 0 0 1-.2-1.26V2.08A.09.09 0 0 1 7 2a.1.1 0 0 1 .08 0l.18.51a10 10 0 0 0 1.9 3.24l2.84 3z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Like</span>
+                            <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl">
+                                <div class="px-4 py-2 space-y-3">
+                                    <div class="flex items-center space-x-4">
+                                        <img src="./assets/images/logos/feed-logo-03.jpg" alt="Profile" class="w-12 h-12 rounded-full object-cover">
+                                        <div class="flex-1">
+                                            <p class="text-sm font-medium text-[#1A1A1A]">Khushi Sharma . <span class="text-[12px] text-[#666666]">2nd</span></p>
+                                            <p class="text-[12px] text-[#666666]">Content & Digital Strategy Lead | Brand Growth | Campaign Execution...</p>
+                                            <p class="text-[12px] text-[#666666]">1w • </p>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <p class="text-[15px]">📊 Excel vs SQL vs Python — which one actually wins?</p>
+                                        <p class="text-[15px]">Short answer: none of them alone. <span class="text-[12px] text-[#666666]">...more</span></p> 
+                                    </div>
                                 </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="comment-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="202" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M5 8h5v1H5zm11-.5v.08a6 6 0 0 1-2.75 5L8 16v-3H5.5A5.51 5.51 0 0 1 0 7.5 5.62 5.62 0 0 1 5.74 2h4.76A5.5 5.5 0 0 1 16 7.5m-2 0A3.5 3.5 0 0 0 10.5 4H5.74A3.62 3.62 0 0 0 2 7.5 3.53 3.53 0 0 0 5.5 11H10v1.33l2.17-1.39A4 4 0 0 0 14 7.58zM5 7h6V6H5z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Comment</span>
+                                <div class="border border-[#E8E8E8]">
+                                    <img src="./assets/images/feed-img-03.png" alt="">
                                 </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="repost-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="255" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M4 10H2V5c0-1.66 1.34-3 3-3h3.85L7.42 0h2.44L12 3 9.86 6H7.42l1.43-2H5c-.55 0-1 .45-1 1zm8-4v5c0 .55-.45 1-1 1H7.15l1.43-2H6.14L4 13l2.14 3h2.44l-1.43-2H11c1.66 0 3-1.34 3-3V6z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Repost</span>
-                                </div>
-                                <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
-                                    <svg xmlns="http://www.w3.org/2000/svg" id="send-privately-small" fill="currentColor" aria-hidden="true" data-rtl="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="232" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
-                                        <path d="M14 2 0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5z"></path>
-                                    </svg>
-                                    <span class="text-[11px] text-center">Send</span>
+                                <div class="flex space-x-6 border-r border-[#E8E8E8] justify-betweenpx-2 sm:px-6 py-2 text-xs sm:text-sm">
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="thumbs-up-outline-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="289" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="m12.91 7-2.25-2.57a8.2 8.2 0 0 1-1.5-2.55L9 1.37A2.08 2.08 0 0 0 7 0a2.08 2.08 0 0 0-2.06 2.08v1.17a5.8 5.8 0 0 0 .31 1.89l.28.86H2.38A1.47 1.47 0 0 0 1 7.47a1.45 1.45 0 0 0 .64 1.21 1.48 1.48 0 0 0-.37 2.06 1.54 1.54 0 0 0 .62.51h.05a1.6 1.6 0 0 0-.19.71A1.47 1.47 0 0 0 3 13.42v.1A1.46 1.46 0 0 0 4.4 15h4.83a5.6 5.6 0 0 0 2.48-.58l1-.42H14V7zM12 12.11l-1.19.52a3.6 3.6 0 0 1-1.58.37H5.1a.55.55 0 0 1-.53-.4l-.14-.48-.49-.21a.56.56 0 0 1-.34-.6l.09-.56-.42-.42a.56.56 0 0 1-.09-.68L3.55 9l-.4-.61A.28.28 0 0 1 3.3 8h5L7.14 4.51a4.2 4.2 0 0 1-.2-1.26V2.08A.09.09 0 0 1 7 2a.1.1 0 0 1 .08 0l.18.51a10 10 0 0 0 1.9 3.24l2.84 3z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Like</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="comment-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="202" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M5 8h5v1H5zm11-.5v.08a6 6 0 0 1-2.75 5L8 16v-3H5.5A5.51 5.51 0 0 1 0 7.5 5.62 5.62 0 0 1 5.74 2h4.76A5.5 5.5 0 0 1 16 7.5m-2 0A3.5 3.5 0 0 0 10.5 4H5.74A3.62 3.62 0 0 0 2 7.5 3.53 3.53 0 0 0 5.5 11H10v1.33l2.17-1.39A4 4 0 0 0 14 7.58zM5 7h6V6H5z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Comment</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="repost-small" fill="currentColor" aria-hidden="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="255" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M4 10H2V5c0-1.66 1.34-3 3-3h3.85L7.42 0h2.44L12 3 9.86 6H7.42l1.43-2H5c-.55 0-1 .45-1 1zm8-4v5c0 .55-.45 1-1 1H7.15l1.43-2H6.14L4 13l2.14 3h2.44l-1.43-2H11c1.66 0 3-1.34 3-3V6z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Repost</span>
+                                    </div>
+                                    <div class="flex flex-col items-center gap-1 cursor-pointer p-1 hover:text-black">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="send-privately-small" fill="currentColor" aria-hidden="true" data-rtl="true" data-supported-dps="16x16" viewBox="0 0 16 16" data-token-id="232" width="16" height="16" class="_0405d558 f5116947 b6331f7e a22da7c4 _4f846a6e eeae3644" role="img" aria-label="">
+                                            <path d="M14 2 0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5z"></path>
+                                        </svg>
+                                        <span class="text-[11px] text-center">Send</span>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- right sidebar -->
-                    <div class="space-y-1">
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl h-69 w-76 px-4 py-4 space-y-2">
+                    <div class="space-y-1 w-full lg:w-64">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-full max-w-sm lg:max-w-full px-4 py-4 space-y-3">
                             <p class="font-medium pb-2">
                                 Today's puzzle games
                             </p>
@@ -357,7 +476,7 @@
                                 <span class="text-lg"></span>
                             </button>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl px-4 py-2 h-auto w-76">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-full max-w-sm lg:max-w-full px-4 py-3 space-y-3">
                             <div class="flex">
                                 <p class="text-lg font-semibold text-gray-800">Add to your feed</p>
                             </div>
@@ -398,29 +517,51 @@
                                 </button>
                             </div>
                         </div>
-                        <div class="border border-[#E8E8E8] rounded-xl">
-                            <img src="./assets/images/hiring-img.png" class="w-76" alt="">
+                        <div class="border border-[#E8E8E8] rounded-xl w-full max-w-sm lg:max-w-full">
+                            <img src="./assets/images/hiring-img.png" class="w-full object-cover" alt="">
                         </div>
-                        <div class="flex flex-col items-center text-[#73716F] text-[12px] space-y-2">
-                            <p class="space-x-2"><span>About</span> <span>Accessibility</span> <span>Help Center</span></p>
-                            <p class="space-x-2"><span>Privacy & Terms</span> <i class="fa-solid fa-caret-down"></i> <span>Ad Choices</span> <span>Advertising</span></p>
-                            <p class="space-x-2"><span>Business Services</span> <i class="fa-solid fa-caret-down"></i> <span>Get the LinkedIn app</span> <span>More</span></p>
-                            <div class="flex items-center">
-                                <div class="flex gap-2">
-                                    <div class="text-[#0077B5]">
-                                        <svg xmlns="http://www.w3.org/2000/svg" id="linkedin-logo-xxsmall" width="56" height="14" fill="currentColor" aria-hidden="true" data-supported-dps="56x14" viewBox="0 0 56 14" data-token-id="297" class="e4da95eb _184848aa _57759e0d" role="img" aria-label="" style="width: 56px; min-width: 56px; height: 14px; min-height: 14px;">
-                                            <path d="m22.1 8.2 3.09 3.8h-2.44L20 8.51V12h-2V2h2v5.88L22.54 5h2.55zm-8-3.4A2.71 2.71 0 0 0 11.89 6V5H10v7h2V8.73a1.74 1.74 0 0 1 1.66-1.93C14.82 6.8 15 7.94 15 8.73V12h2V8.29c0-2.2-.73-3.49-2.86-3.49zM32 8.66a4 4 0 0 1 0 .44h-5.25v.07a1.79 1.79 0 0 0 1.83 1.43 2.5 2.5 0 0 0 1.84-.69l1.33 1a4.3 4.3 0 0 1-3.25 1.29 3.49 3.49 0 0 1-3.7-3.75 3.58 3.58 0 0 1 3.76-3.65C30.44 4.8 32 6.13 32 8.66m-1.86-.86a1.46 1.46 0 0 0-1.59-1.4 1.64 1.64 0 0 0-1.8 1.4zM2 2H0v10h6v-2H2zm36 0h2v10h-1.89v-.7a2.44 2.44 0 0 1-2 .9 3.41 3.41 0 0 1-3.31-3.7 3.36 3.36 0 0 1 3.3-3.7 2.62 2.62 0 0 1 1.9.7zm.15 6.5a1.63 1.63 0 0 0-1.62-1.85A1.76 1.76 0 0 0 34.9 8.5a1.76 1.76 0 0 0 1.63 1.85 1.63 1.63 0 0 0 1.62-1.85M8 1.8A1.27 1.27 0 0 0 6.75 3a1.25 1.25 0 0 0 2.5 0A1.27 1.27 0 0 0 8 1.8M7 12h2V5H7zM56 1v12a1 1 0 0 1-1 1H43a1 1 0 0 1-1-1V1a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1M46 5h-2v7h2zm.25-2a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0M54 8.29c0-2.2-.73-3.49-2.86-3.49A2.71 2.71 0 0 0 48.89 6V5H47v7h2V8.73a1.74 1.74 0 0 1 1.66-1.93C51.82 6.8 52 7.94 52 8.73V12h2z" class="background-mercado"></path>
-                                        </svg>
-                                    </div>
-                                    <p class="text-[#181818]">LinkedIn Corporation © 2026</p>
-                                </div>
+                        <div class="flex flex-col items-center sm:items-start text-[#73716F] text-xs gap-2 px-4 text-center sm:text-left">
+
+                            <!-- Row 1 -->
+                            <div class="flex flex-wrap justify-center sm:justify-start gap-x-3 gap-y-1">
+                                <span>About</span>
+                                <span>Accessibility</span>
+                                <span>Help Center</span>
                             </div>
+
+                            <!-- Row 2 -->
+                            <div class="flex flex-wrap justify-center sm:justify-start gap-x-3 gap-y-1">
+                                <span>Privacy & Terms</span>
+                                <i class="fa-solid fa-caret-down text-[10px]"></i>
+                                <span>Ad Choices</span>
+                                <span>Advertising</span>
+                            </div>
+
+                            <!-- Row 3 -->
+                            <div class="flex flex-wrap justify-center sm:justify-start gap-x-3 gap-y-1">
+                                <span>Business Services</span>
+                                <i class="fa-solid fa-caret-down text-[10px]"></i>
+                                <span>Get the LinkedIn app</span>
+                                <span>More</span>
+                            </div>
+
+                            <!-- Footer -->
+                            <div class="flex flex-col sm:flex-row items-center gap-2 mt-2">
+                                <div class="text-[#0077B5]">
+                                    <!-- SVG stays same -->
+                                    <svg width="56" height="14" fill="currentColor"></svg>
+                                </div>
+                                <p class="text-[#181818] text-xs text-center sm:text-left">
+                                    LinkedIn Corporation © 2026
+                                </p>
+                            </div>
+
                         </div>
                     </div>                  
                 </div>
 
                 <!-- massanging chat box -->
-                <div class="fixed bottom-0 right-4 w-80 bg-[#FFFFFF] border border-[#E8E8E8] rounded-t-xl shadow-2xl flex items-center justify-between px-3 py-2 cursor-pointer hover:bg-gray-50 transition-all">
+                <div class="fixed bottom-0 right-0 w-80 bg-[#FFFFFF] border border-[#E8E8E8] rounded-t-xl shadow-2xl flex items-center justify-between px-3 py-2 cursor-pointer hover:bg-gray-50 transition-all">
                     <div class="flex items-center gap-3">
                         <div class="relative w-10 h-10">
                             <img src="./assets/images/profile-img.jpg" alt="User" class="w-full h-full rounded-full object-cover shadow-sm">
@@ -444,5 +585,16 @@
                 </div>
             </div>
         </div>
+
+        <!-- hammbugger -->
+        <script id="menu-script">
+            const btn = document.getElementById('menuBtn');
+            const menu = document.getElementById('mobileMenu');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        </script>
+
     </body>
 </html>

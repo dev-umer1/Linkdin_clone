@@ -6,35 +6,40 @@
         <title>Grow | LinkedIn</title>
         <link rel="stylesheet" href="./src/output.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    </head>
+    </head> 
     <body class="font-['-apple-system','system-ui','Segoe UI','Roboto','Helvetica Neue','Arial','sans-serif']">
         <div class="grid min-h-screen bg-[#F4F2EE]">
+
             <!-- nav bar -->
             <nav class="grid fixed top-0 w-full z-50">
-                <div class="flex items-center justify-between h-13 px-18 bg-[#FFFFFF] text-[#666666]">
+                <div class="flex items-center justify-between h-13 md:px-18 px-6 bg-[#FFFFFF] text-[#666666]">
                     <div class="flex space-x-1">  
                         <div class="flex items-center w-10 h-10 cursor-pointer">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-14 h-14 text-[#0A66C2]">
                                 <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path>
                             </svg>
                         </div>
-                        <div class="flex relative w-70">
-                            <div class="absolute inset-y-0 flex items-center pl-3 pointer-events-none">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-6 text-[#404040]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <div class="relative min-w-0 w-28 min-[400px]:w-36 sm:w-40 md:w-48 lg:w-64 xl:w-72">
+                            <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-[#404040]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
                                 </svg>
                             </div>
-                            <input type="text" placeholder="Search" class="text-sm border border-[#AAAAAA] placeholder:text-[#706666] rounded-full pl-10 pr-4 h-9 w-full focus:outline-none"/>
+                            <input
+                                type="text"
+                                placeholder="Search"
+                                class="w-full min-w-0 h-9 text-sm border border-[#AAAAAA] placeholder:text-[#706666] rounded-full pl-9 pr-3 focus:outline-none"
+                            />
                         </div>
                     </div>
-                    <div class="flex space-x-6 border-r border-[#E8E8E8] pr-4 pl-28">
+                    <div class="hidden md:flex space-x-6 border-r border-[#E8E8E8] pr-4 lg:pl-18">
                         <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-supported-dps="24x24" fill="currentColor" class="mercado-match" width="24" height="24" focusable="false">
                                 <path d="M23 9v2h-2v7a3 3 0 01-3 3h-4v-6h-4v6H6a3 3 0 01-3-3v-7H1V9l11-7 5 3.18V2h3v5.09z"></path>
                             </svg>
                             <a href="linkedin-feed.html" class="text-[12px]">Home</a>
                         </div>
-                        <div class="flex flex-col items-center cursor-pointer p-1 text-black border-b-2 border-[#191919]">
+                        <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black text-black border-b-2 border-[#191919]">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-supported-dps="24x24" fill="currentColor" class="mercado-match" width="24" height="24" focusable="false">
                                 <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
                             </svg>
@@ -60,29 +65,90 @@
                         </div>
                         <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <img src="./assets/images/profile-img.jpg" alt="Profile" class="w-6 h-6 rounded-full object-cover">                           
-                                <a href="linkedin-profile.html" class="text-[12px]">Me <i class="fa-solid fa-caret-down text-[12px]"></i></a>
+                            <a href="linkedin-profile.html" class="text-[12px]">Me <i class="fa-solid fa-caret-down text-[12px]"></i></a>
                         </div>
                     </div>
-                    <div class="flex space-x-6 items-center">
+                    <div class="flex md:space-x-6 space-x-2 items-center">
                         <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-supported-dps="24x24" fill="currentColor" class="mercado-match" width="24" height="24" focusable="false">
                             <path d="M3 3h4v4H3zm7 4h4V3h-4zm7-4v4h4V3zM3 14h4v-4H3zm7 0h4v-4h-4zm7 0h4v-4h-4zM3 21h4v-4H3zm7 0h4v-4h-4zm7 0h4v-4h-4z"></path>
                             </svg>
-                            <span class="text-[12px]">For Business <i class="fa-solid fa-caret-down text-[12px]"></i></span>
+                            <span class="text-[12px] hidden md:inline">For Business <i class="fa-solid fa-caret-down text-[12px]"></i></span>
                         </div>
                         <div class="flex flex-col items-center cursor-pointer p-1 hover:text-black">
                             <i class="fa-solid fa-square text-[#E7A33E] text-[22px]"></i>
-                            <span class="text-[11px]">Try Premium for PKRO</span>
-                        </div>   
-                    </div>      
+                            <span class="text-[11px] hidden md:inline">Try Premium for PKRO</span>
+                        </div>  
+                    </div>
+                    <button id="menuBtn" class="md:hidden p-2 pr-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>      
                 </div>
             </nav>
 
+            <!-- Responsive section -->
+            <div id="mobileMenu" class="hidden fixed top-14 left-0 w-full bg-white border-t border-[#E8E8E8] shadow-md z-40">
+
+                <div class="flex flex-col divide-y">
+
+                    <!-- Home -->
+                    <a href="linkedin-feed.html" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M23 9v2h-2v7a3 3 0 01-3 3h-4v-6h-4v6H6a3 3 0 01-3-3v-7H1V9l11-7 5 3.18V2h3v5.09z"></path>
+                        </svg>
+                        <span class="text-[12px]">Home</span>
+                    </a>
+
+                    <!-- Network -->
+                    <a href="linkedin-network.html" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
+                        </svg>
+                        <span class="text-[12px]">My Network</span>
+                    </a>
+
+                    <!-- Jobs -->
+                    <a href="#" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
+                        </svg>
+                        <span class="text-[12px]">Jobs</span>
+                    </a>
+
+                    <!-- Messaging -->
+                    <a href="#" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M16 4H8a7 7 0 000 14h4v4l8.16-5.39A6.78 6.78 0 0023 11a7 7 0 00-7-7zm-8 8.25A1.25 1.25 0 119.25 11 1.25 1.25 0 018 12.25zm4 0A1.25 1.25 0 1113.25 11 1.25 1.25 0 0112 12.25zm4 0A1.25 1.25 0 1117.25 11 1.25 0 0116 12.25z"></path>
+                        </svg>
+                        <span class="text-[12px]">Messaging</span>
+                    </a>
+
+                    <!-- Notifications -->
+                    <a href="#" class="p-4 flex items-center gap-3 hover:text-black">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M22 19h-8.28a2 2 0 11-3.44 0H2v-1a4.52 4.52 0 011.17-2.83l1-1.17h15.7l1 1.17A4.42 4.42 0 0122 18zM18.21 7.44A6.27 6.27 0 0012 2a6.27 6.27 0 00-6.21 5.44L5 13h14z"></path>
+                        </svg>
+                        <span class="text-[12px]">Notifications</span>
+                    </a>
+
+                    <!-- Profile -->
+                    <a href="linkedin-profile.html" class="p-4 flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                            <path d="M12 16v6H3v-6a3 3 0 013-3h3a3 3 0 013 3zm5.5-3A3.5 3.5 0 1014 9.5a3.5 3.5 0 003.5 3.5zm1 2h-2a2.5 2.5 0 00-2.5 2.5V22h7v-4.5a2.5 2.5 0 00-2.5-2.5zM7.5 2A4.5 4.5 0 1012 6.5 4.49 4.49 0 007.5 2z"></path>
+                        </svg>
+                        <span class="text-[12px]">Profile</span>
+                    </a>
+
+                </div>
+            </div>
+
             <div class="grid justify-center">
-                <div class="flex flex-row space-x-6 px-17 pt-19 pb-6">
+                <div class="flex md:flex-row flex-col md:px-18 px-3 pt-20 space-x-3">
                     <!-- slider  -->
-                    <div class="flex flex-col space-y-4">
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-78 h-86 overflow-hidden shadow-sm">
+                    <div class="flex flex-col space-y-4 w-full lg:w-64">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm">
                             <div class="font-semibold text-[16px] py-3.5 px-6">
                                 <p>Manage my network</p>
                             </div>
@@ -131,7 +197,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-78 h-62 overflow-hidden shadow-sm">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm">
                             <img src="./assets/images/hiring-img.png" alt="" class="border-l-6 border-r-6 border-[#FFFFFF]">
                         </div>
                         <div class="flex flex-col items-center text-[#73716F] text-[12px] space-y-2">
@@ -152,8 +218,8 @@
                     </div>
 
                     <!-- bottom feed -->
-                    <div class="flex flex-col space-y-4">
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-12 overflow-hidden shadow-sm">
+                    <div class="flex flex-col space-y-4 pb-16">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm">
                             <div class="flex px-6 items-center gap-6">
                                 <p class="font-semibold text-[16px] py-2.5 px-3 hover:bg-[#F3F3F3] text-[#00714A] border-b-3 border-[#00714A]">
                                     Grow
@@ -163,14 +229,14 @@
                                 </p>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-12 overflow-hidden shadow-sm">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm">
                             <div class="flex justify-between items-center px-3 py-2">
                                 <p class="text-[16px]">No pending invitations</p>
                                 <p class="font-semibold text-[16px] px-2 py-1 rounded hover:bg-[#F3F3F3]">Manage</p>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-31 overflow-hidden shadow-sm">
-                            <div class="flex justify-between px-3 py-3">
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm">
+                            <div class="flex md:flex-row flex-col justify-between px-3 py-3">
                                 <div class="text-[16px]">
                                     15 connections proved their puzzle skills. join in.
                                 </div>
@@ -187,41 +253,50 @@
                                     </button>
                                 </div>
                             </div>
-                            <div class="px-4">
-                                <div class="flex items-center justify-between pr-5">
-                                    <div class="flex items-center gap-2">
-                                        <img class="w-10 h-10" src="https://static.licdn.com/aero-v1/sc/h/6h34s6l8pidi1mp97ykfks8tl" alt="Zip" class="games-entrypoints-module__puzzle-icon">
-                                        <div class="flex-1">
-                                            <span class="text-[16px] font-semibold text-[#1A1A1A]">Zip</span><span>#319</span>
-                                            <p class="text-[12px]">15 connections played</p>
-                                        </div>
-                                        <button class="px-2 py-1 border border-[#0A66C2] rounded-full font-medium text-[#0A66C2] hover:bg-[#EBF4FD] hover:border-2 transition">
-                                            <span>Solve</span>
-                                        </button>
+                            <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-0 px-4 pb-4">
+                                <!-- Zip -->
+                                <div class="flex items-center gap-3 sm:flex-1 min-w-0 sm:pr-4">
+                                    <img class="w-10 h-10 shrink-0 games-entrypoints-module__puzzle-icon" src="https://static.licdn.com/aero-v1/sc/h/6h34s6l8pidi1mp97ykfks8tl" alt="Zip">
+                                    <div class="flex-1 min-w-0">
+                                        <p class="truncate"><span class="text-base font-semibold text-[#1A1A1A]">Zip</span> <span class="text-sm">#319</span></p>
+                                        <p class="text-xs truncate">15 connections played</p>
                                     </div>
-                                    <div class="border border-[#E8E8E8] h-12"></div>
-                                    <div class="flex items-center space-x-3">
-                                        <img class="w-10 h-10" src="https://static.licdn.com/aero-v1/sc/h/9apueo26n1nt4ih0y65rq1r2l" alt="Mini Sudoku" class="games-entrypoints-module__puzzle-icon">
-                                        <div class="flex-1">
-                                            <span class="text-[16px] font-semibold text-[#1A1A1A]">Mini Sudoku</span><span>#172</span>
-                                            <p class="text-[12px]">friday, Jan 30</p>
-                                        </div>  
-                                        <button class="px-2 py-1 border border-[#0A66C2] rounded-full font-medium text-[#0A66C2] hover:bg-[#EBF4FD] hover:border-2 transition">
-                                            <span>Solve</span>
-                                        </button>                                 
+                                    <button class="shrink-0 px-3 py-1 border border-[#0A66C2] rounded-full font-medium text-[#0A66C2] hover:bg-[#EBF4FD] hover:border-2 transition">
+                                        Solve
+                                    </button>
+                                </div>
+
+                                <div class="hidden sm:block w-px h-12 bg-[#E8E8E8] shrink-0"></div>
+
+                                <!-- Mini Sudoku -->
+                                <div class="flex items-center gap-3 sm:flex-1 min-w-0 sm:px-4">
+                                    <img class="w-10 h-10 shrink-0 games-entrypoints-module__puzzle-icon" src="https://static.licdn.com/aero-v1/sc/h/9apueo26n1nt4ih0y65rq1r2l" alt="Mini Sudoku">
+                                    <div class="flex-1 min-w-0">
+                                        <p class="truncate"><span class="text-base font-semibold text-[#1A1A1A]">Mini Sudoku</span> <span class="text-sm">#172</span></p>
+                                        <p class="text-xs truncate">Friday, Jan 30</p>
                                     </div>
-                                    <div class="border border-[#E8E8E8] h-12"></div>
-                                    <div class="flex items-center space-x-3">
-                                        <img class="w-10 h-10" src="https://static.licdn.com/aero-v1/sc/h/im5l00imv9odauybfemlfxm6" alt="Tango" class="games-entrypoints-module__puzzle-icon">
-                                        <div class="flex-1">
-                                            <span class="text-[16px] font-semibold text-[#1A1A1A]">Tango</span><span>#480</span>
-                                            <p class="text-[12px]">friday, Jan 30</p>
-                                        </div>                                   
+                                    <button class="shrink-0 px-3 py-1 border border-[#0A66C2] rounded-full font-medium text-[#0A66C2] hover:bg-[#EBF4FD] hover:border-2 transition">
+                                        Solve
+                                    </button>
+                                </div>
+
+                                <div class="hidden sm:block w-px h-12 bg-[#E8E8E8] shrink-0"></div>
+
+                                <!-- Tango -->
+                                <div class="flex items-center gap-3 sm:flex-1 min-w-0 sm:pl-4">
+                                    <img class="w-10 h-10 shrink-0 games-entrypoints-module__puzzle-icon" src="https://static.licdn.com/aero-v1/sc/h/im5l00imv9odauybfemlfxm6" alt="Tango">
+                                    <div class="flex-1 min-w-0">
+                                        <p class="truncate"><span class="text-base font-semibold text-[#1A1A1A]">Tango</span> <span class="text-sm">#480</span></p>
+                                        <p class="text-xs truncate">Friday, Jan 30</p>
                                     </div>
-                                </div>                           
-                            </div>
+                                    <button class="shrink-0 px-3 py-1 border border-[#0A66C2] rounded-full font-medium text-[#0A66C2] hover:bg-[#EBF4FD] hover:border-2 transition">
+                                        Solve
+                                    </button>
+                                </div>
+                            </div>                        
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-50 overflow-hidden shadow-sm px-4 p-3">
+                        <!-- Achieve your goals faster with Premium -->
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm px-4 p-3">
                             <div class="flex justify-between">
                                 <div class="font-semibold text-[16px]">
                                     Achieve your goals faster with Premium
@@ -235,7 +310,7 @@
                             <p class="mb-4">
                                 See who's viewed your profile and directly message members outside of your network.
                             </p>
-                            <div class="flex items-center space-x-2 mb-4">
+                            <div class="flex items-center md:space-x-2 space-x-8 mb-4">
                                 <div class="flex -space-x-2">
                                     <img src="./assets/images/logos/profile-logo-01.jpg" class="inline-block h-6 w-6 rounded-full border-2 border-[#E8E8E8]">
                                     <img src="./assets/images/logos/profile-logo-02.jpg" class="inline-block h-6 w-6 rounded-full border-2 border-[#E8E8E8]">
@@ -254,13 +329,14 @@
                                 </p>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-auto overflow-hidden shadow-sm px-3">
-                            <div class="flex justify-between items-center py-2">
+                        <!-- People you may know based on your recent activity -->
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm px-3">
+                            <div class="flex md:flex-row flex-col justify-between py-2">
                                 <p class="text-[16px]">People you may know based on your recent activity</p>
-                                <p class="font-semibold text-[16px] px-2 py-1 rounded hover:bg-[#F3F3F3]">Show all</p>
+                                <p class="font-semibold text-[16px] md:px-2 px-0 py-1 rounded hover:bg-[#F3F3F3]">Show all</p>
                             </div>
                             <div class="flex flex-col space-y-2 mb-2">
-                                <div  class="flex gap-2">
+                                <div class="flex md:flex-row flex-col items-center justify-center gap-2">
                                     <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-48 h-69 overflow-hidden shadow-sm">
                                         <div class="w-full">
                                             <img src="./assets/images/profile-img-bg.png" class="h-15 object-cover">
@@ -350,7 +426,7 @@
                                         </div>                                    
                                     </div>
                                 </div>
-                                <div class="flex gap-2">
+                                <div class="flex md:flex-row flex-col items-center justify-center gap-2">
                                     <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-48 h-69 overflow-hidden shadow-sm">
                                         <div class="w-full">
                                             <img src="./assets/images/profile-img-bg.png" class="h-15 object-cover">
@@ -442,13 +518,14 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-auto overflow-hidden shadow-sm px-3">
-                            <div class="flex justify-between items-center py-2">
+                        <!-- Popular on linkedIn -->
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm px-3">
+                            <div class="flex md:flex-row flex-col justify-between py-2">
                                 <p class="text-[16px]">Popular on linkedIn</p>
                                 <p class="font-semibold text-[16px] px-2 py-1 rounded hover:bg-[#F3F3F3]">Show all</p>
                             </div>
                             <div class="flex flex-col space-y-2 mb-2">
-                                <div  class="flex gap-3">
+                                <div class="flex md:flex-row flex-col items-center justify-center gap-3">
                                     <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-62 h-69 overflow-hidden shadow-sm">
                                         <div class="w-full">
                                             <img src="./assets/images/profile-img-bg.png" class="h-16 object-cover">
@@ -516,7 +593,7 @@
                                         </div>
                                     </div>
                                 </div>
-                                <div class="flex gap-3">
+                                <div class="flex md:flex-row flex-col items-center justify-center gap-3">
                                     <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-62 h-69 overflow-hidden shadow-sm">
                                         <div class="w-full">
                                             <img src="./assets/images/profile-img-bg.png" class="h-16 object-cover">
@@ -586,12 +663,13 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-198 h-auto overflow-hidden shadow-sm px-3">
+                        <!-- More suggestions for you -->
+                        <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-auto h-auto overflow-hidden shadow-sm px-3">
                             <div class="flex items-center py-2">
                                 <p class="text-[16px]">More suggestions for you</p>
                             </div>
                             <div class="flex flex-col space-y-2 mb-2">
-                                <div  class="flex gap-2">
+                                <div  class="flex  md:flex-row flex-col items-center justify-center gap-2">
                                     <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-48 h-69 overflow-hidden shadow-sm">
                                         <div class="w-full">
                                             <img src="./assets/images/profile-img-bg.png" class="h-15 object-cover">
@@ -681,7 +759,7 @@
                                         </div>                                    
                                     </div>
                                 </div>
-                                <div class="flex gap-2">
+                                <div class="flex md:flex-row flex-col items-center justify-center gap-2">
                                     <div class="bg-[#FFFFFF] border border-[#E8E8E8] rounded-xl w-48 h-69 overflow-hidden shadow-sm">
                                         <div class="w-full">
                                             <img src="./assets/images/profile-img-bg.png" class="h-15 object-cover">
@@ -777,7 +855,7 @@
                 </div> 
 
                 <!-- massanging chat box -->
-                <div class="fixed bottom-0 right-4 w-80 bg-[#FFFFFF] border border-[#E8E8E8] rounded-t-xl shadow-2xl flex items-center justify-between px-3 py-2 cursor-pointer hover:bg-gray-50 transition-all">
+                <div class="fixed bottom-0 right-0 w-80 bg-[#FFFFFF] border border-[#E8E8E8] rounded-t-xl shadow-2xl flex items-center justify-between px-3 py-2 cursor-pointer hover:bg-gray-50 transition-all">
                     <div class="flex items-center gap-3">
                         <div class="relative w-10 h-10">
                             <img src="./assets/images/profile-img.jpg" alt="User" class="w-full h-full rounded-full object-cover shadow-sm">
@@ -801,5 +879,16 @@
                 </div>
             </div>   
         </div>
+
+        <!-- hammbugger -->
+        <script id="menu-script">
+            const btn = document.getElementById('menuBtn');
+            const menu = document.getElementById('mobileMenu');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+        </script>
+
     </body>
 </html>
